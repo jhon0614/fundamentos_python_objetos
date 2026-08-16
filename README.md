@@ -148,7 +148,6 @@ El repositorio incluye:
 
 -   Código fuente de los ejemplos replicados.
 -   Proyectos desarrollados para cada taller.
--   Proyecto final del **Sistema de Préstamos de Equipos** con
-    aplicación de POO.
+-   Proyecto final del **Sistema de Préstamos de Equipos**
 -   Este **README.md** con explicación de la lógica aplicada, ejemplos
     de ejecución y reflexión personal.
